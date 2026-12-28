@@ -65,7 +65,6 @@
 		D10000000000000000000003 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				B10000000000000000000009 /* ManualControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualControls.swift; sourceTree = "<group>"; };
 		B10000000000000000000008 /* FloatingPrompter.app */,
 			);
 			name = Products;
@@ -130,7 +129,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10000000000000000000007 /* ManualControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* ManualControls.swift */; };
 		A10000000000000000000006 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
